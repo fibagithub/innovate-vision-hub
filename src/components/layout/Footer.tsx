@@ -69,7 +69,7 @@ export function Footer() {
             <h4 className="font-display font-semibold mb-4">{t('footer.products')}</h4>
             <ul className="space-y-3">
               {footerLinks.products.map((link) => (
-                <li key={link.href}>
+                <li key={link.label}>
                   {link.external ? (
                     <a href={link.href} target="_blank" rel="noopener noreferrer" className="text-background/70 hover:text-background transition-colors">{link.label}</a>
                   ) : (
