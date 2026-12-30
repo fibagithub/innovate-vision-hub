@@ -30,6 +30,7 @@ export type Database = {
           session_id: string
           visitor_id: string
         }
+        ComputedFields: never
         Insert: {
           browser?: string | null
           city?: string | null
@@ -81,6 +82,7 @@ export type Database = {
           updated_at: string
           website_url: string | null
         }
+        ComputedFields: never
         Insert: {
           aimag?: string | null
           count?: number | null
@@ -129,6 +131,7 @@ export type Database = {
           updated_at: string
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           avatar_url?: string | null
           created_at?: string
@@ -171,6 +174,7 @@ export type Database = {
           usage_metric: string | null
           usage_metric_mn: string | null
         }
+        ComputedFields: never
         Insert: {
           benefits?: Json | null
           benefits_mn?: Json | null
@@ -227,6 +231,7 @@ export type Database = {
           updated_at: string
           updated_by: string | null
         }
+        ComputedFields: never
         Insert: {
           content?: string | null
           content_mn?: string | null
@@ -269,6 +274,7 @@ export type Database = {
           position_mn: string | null
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           bio?: string | null
           bio_mn?: string | null
@@ -312,6 +318,7 @@ export type Database = {
           role: Database["public"]["Enums"]["app_role"]
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           id?: string
